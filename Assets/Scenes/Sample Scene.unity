@@ -26554,6 +26554,7 @@ GameObject:
   m_Component:
   - component: {fileID: 1238433023}
   - component: {fileID: 1238433022}
+  - component: {fileID: 1238433024}
   m_Layer: 0
   m_Name: GameController
   m_TagString: Untagged
@@ -26611,6 +26612,18 @@ Transform:
   m_Children: []
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &1238433024
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1238433021}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e8cdd5de690414d49bd9210729a4e0de, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
 --- !u!1001 &1238869395
 PrefabInstance:
   m_ObjectHideFlags: 0

@@ -63,6 +63,7 @@
   <ItemGroup>
     <Compile Include="Assets\Scripts\GameController.cs" />
     <Compile Include="Assets\Scripts\Pathfinder.cs" />
+    <Compile Include="Assets\quitgame.cs" />
     <Compile Include="Assets\Scripts\UnitController.cs" />
     <Compile Include="Assets\Scripts\GridMap.cs" />
     <Compile Include="Assets\Scripts\CameraController.cs" />
